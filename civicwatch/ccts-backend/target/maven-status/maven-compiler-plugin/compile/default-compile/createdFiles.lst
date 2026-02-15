@@ -1,0 +1,15 @@
+com\civicwatch\backend\repository\UserRepository.class
+com\civicwatch\backend\entity\User$UserBuilder.class
+com\civicwatch\backend\service\AuthService.class
+com\civicwatch\backend\config\SecurityConfig.class
+com\civicwatch\backend\dto\RegisterRequest.class
+com\civicwatch\backend\dto\RegisterResponse.class
+com\civicwatch\backend\dto\LoginResponse.class
+com\civicwatch\backend\controller\TestController.class
+com\civicwatch\backend\controller\AuthController.class
+com\civicwatch\backend\CctsBackendApplication.class
+com\civicwatch\backend\controller\OAuthController.class
+com\civicwatch\backend\dto\LoginResponse$LoginResponseBuilder.class
+com\civicwatch\backend\dto\OAuthLoginRequest.class
+com\civicwatch\backend\entity\User.class
+com\civicwatch\backend\dto\LoginRequest.class

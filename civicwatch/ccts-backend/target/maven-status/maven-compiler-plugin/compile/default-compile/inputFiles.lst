@@ -1,0 +1,13 @@
+C:\Users\dhruv\Desktop\CPP\civicwatch\ccts-backend\src\main\java\com\civicwatch\backend\CctsBackendApplication.java
+C:\Users\dhruv\Desktop\CPP\civicwatch\ccts-backend\src\main\java\com\civicwatch\backend\config\SecurityConfig.java
+C:\Users\dhruv\Desktop\CPP\civicwatch\ccts-backend\src\main\java\com\civicwatch\backend\controller\AuthController.java
+C:\Users\dhruv\Desktop\CPP\civicwatch\ccts-backend\src\main\java\com\civicwatch\backend\controller\OAuthController.java
+C:\Users\dhruv\Desktop\CPP\civicwatch\ccts-backend\src\main\java\com\civicwatch\backend\controller\TestController.java
+C:\Users\dhruv\Desktop\CPP\civicwatch\ccts-backend\src\main\java\com\civicwatch\backend\dto\LoginRequest.java
+C:\Users\dhruv\Desktop\CPP\civicwatch\ccts-backend\src\main\java\com\civicwatch\backend\dto\LoginResponse.java
+C:\Users\dhruv\Desktop\CPP\civicwatch\ccts-backend\src\main\java\com\civicwatch\backend\dto\OAuthLoginRequest.java
+C:\Users\dhruv\Desktop\CPP\civicwatch\ccts-backend\src\main\java\com\civicwatch\backend\dto\RegisterRequest.java
+C:\Users\dhruv\Desktop\CPP\civicwatch\ccts-backend\src\main\java\com\civicwatch\backend\dto\RegisterResponse.java
+C:\Users\dhruv\Desktop\CPP\civicwatch\ccts-backend\src\main\java\com\civicwatch\backend\entity\User.java
+C:\Users\dhruv\Desktop\CPP\civicwatch\ccts-backend\src\main\java\com\civicwatch\backend\repository\UserRepository.java
+C:\Users\dhruv\Desktop\CPP\civicwatch\ccts-backend\src\main\java\com\civicwatch\backend\service\AuthService.java
